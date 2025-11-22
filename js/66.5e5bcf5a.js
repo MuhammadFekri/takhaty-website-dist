@@ -1,0 +1,1 @@
+"use strict";(self["webpackChunkadmin_panel"]=self["webpackChunkadmin_panel"]||[]).push([[66],{4066:function(n,e,a){a.r(e)}}]);
